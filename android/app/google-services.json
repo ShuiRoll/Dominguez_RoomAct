@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019350847787",
+    "project_id": "dominguez-student-app",
+    "storage_bucket": "dominguez-student-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019350847787:android:6ec91ecaf9f5b8ed02b56e",
+        "android_client_info": {
+          "package_name": "com.example.dominguez_navigation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcBbRw3X8Ok4l1OhLJ2xMmNQwDnO9_oAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
