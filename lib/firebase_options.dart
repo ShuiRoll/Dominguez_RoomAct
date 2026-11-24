@@ -57,7 +57,6 @@ class DefaultFirebaseOptions {
     projectId: 'dominguez-student-app',
     storageBucket: 'dominguez-student-app.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyAqHW2JUt_K-sYSzxOO-I_ifbHhQ6OuxWU',
     appId: '1:1019350847787:ios:83c153d9a431d93602b56e',
@@ -66,7 +65,6 @@ class DefaultFirebaseOptions {
     storageBucket: 'dominguez-student-app.firebasestorage.app',
     iosBundleId: 'com.example.dominguezNavigationApp',
   );
-
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyAqHW2JUt_K-sYSzxOO-I_ifbHhQ6OuxWU',
     appId: '1:1019350847787:ios:83c153d9a431d93602b56e',
