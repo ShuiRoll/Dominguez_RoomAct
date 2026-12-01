@@ -22,6 +22,19 @@ class DashboardPage extends StatelessWidget {
             onPressed: () {
               Navigator.of(context).push(
                 MaterialPageRoute(
+                  builder: (context) => const StudentCrudPage(),
+                ),
+              );
+            },
+            icon: const Icon(Icons.storage),
+            label: const Text('Manage Student Records'),
+          ),
+          const SizedBox(height: 12),
+
+          ElevatedButton.icon(
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
                   builder: (context) => const ImageUploadPage(),
                 ),
               );
@@ -29,6 +42,7 @@ class DashboardPage extends StatelessWidget {
             icon: const Icon(Icons.cloud_upload),
             label: const Text('Upload Image'),
           ),
+          const SizedBox(height: 20),
 
           Text(
             'Welcome, $username!',
